@@ -1,0 +1,20 @@
+{
+  "name": "tornado",
+  "package": "tornado",
+  "version": "1.0.0",
+  "title": "مكتبة tornado — خادم ويب غير متزامن للغة APL",
+  "description": "خادم ويب غير متزامن. كلمات عربية للغة APL تلف حزمة tornado.",
+  "entry": "tornado_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tornado"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tornado"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tornado"
+}
